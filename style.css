@@ -1,0 +1,22 @@
+.hero{
+    height: 90vh;
+    color:rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+     align-items: center;
+    text-align: center;
+    background: url("assets/Travel\ Vision\ Board\ Inspiration.jpg");
+    
+}
+
+.carte1{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;;
+
+}
+#button{
+    background-color: rgb(153, 115, 115);
+
+}
+
